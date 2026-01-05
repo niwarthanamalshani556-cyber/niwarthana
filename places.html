@@ -1,0 +1,154 @@
+<!DOCtype>
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+	<style>
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h2, p {
+  margin: 20px;
+  text-align: justify;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #d98ba7;
+}
+
+ul li {
+  float: right;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: right;	
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+
+ul li a:hover {
+  background-color: #808000;
+}
+</style>
+</head>
+<body>
+<nav>
+<ul>
+  <li><a 
+    href="personal Details.html">Travelling</a></li>
+   <li><a 
+    href="Tribes.html">Tribes</a></li>
+    <li><a 
+    href="Plants.html">Plants</a></li>
+  <li><a
+   href="Animals.html">Animals</a></li>
+     <li><a 
+    href="About.html">About</a></li>
+    <li><a 
+    href="index.html">Home</a></li>
+    
+</ul>
+</nav>
+<style>
+nav{
+    font-family: monotype corsiva;
+    font-size:35px ;
+  }
+</style>
+<h3><i><ol>
+<h5><li>පේරැ</li>
+  <li>බොලිවියාව</li>
+  <li>ඉක්වදෝරය</li>
+  <li>බ්‍රසීලය</li>
+  <li>ගයනාව</li></h5>
+<style>
+
+  h5{
+    font-family: impact;
+color: black;
+font-size: 30px;
+  }
+</style>
+<div class="slideshow-container">
+
+<div class="mySlides fade">
+  <div class="numbertext">1 / 2</div>
+  <img src="E:\2025-ICTT-2nd Batch\Malshani Niwarthana\M11\My Project html\image\MAP1.JPEG.JPEG" 
+  <div class="text"></div>
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">2 / 2</div>
+  <img src="E:\2025-ICTT-2nd Batch\Malshani Niwarthana\M11\My Project html\image\MAP2.JPEG.JPEG" 
+  <div class="text"></div>
+</div>
+
+
+<style>
+  div class{
+    align-content: center;
+  }
+</style>
+<a class="prev" onclick="plusSlides(1)">❮</a>
+<a class="next" onclick="plusSlides(1)">❯</a>
+
+</div>
+<br>
+
+<div style="text-align:center">
+  <span class="dot" onclick="currentSlide(1)"></span> 
+  <span class="dot" onclick="currentSlide(2)"></span> 
+  <span class="dot" onclick="currentSlide(3)"></span> 
+</div>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+</script>
+<button onclick="Go back()"class="BACK-btn"></button>
+<a href="about.html">Go back</a>
+<style>
+  button{
+    font-size: 30px;
+  }
+</style>
+</body>
+</html>
+
